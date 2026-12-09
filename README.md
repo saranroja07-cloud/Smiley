@@ -22,7 +22,7 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
-"""
+~~~
 index.html
 
 <!DOCTYPE html>
@@ -145,7 +145,7 @@ canvas.addEventListener("mouseleave", () => drawing = false);
 function clearCanvas() {
     ctx.clearRect(0, 0, canvas.width, canvas.height);
 }
-"""
+~~~
 
 
 ## OUTPUT
